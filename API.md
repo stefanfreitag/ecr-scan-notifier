@@ -4,6 +4,8 @@
 
 ### EcrScanNotifier <a name="EcrScanNotifier" id="ecr-scan-notifier.EcrScanNotifier"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="ecr-scan-notifier.EcrScanNotifier.Initializer"></a>
 
 ```typescript
