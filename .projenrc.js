@@ -6,7 +6,8 @@ const project = new awscdk.AwsCdkConstructLibrary({
   authorName: 'Stefan Freitag',
   authorEmail: 'stefan.freitag@udo.edu',
   authorOrganization: false,
-  cdkVersion: '2.272.0',
+  cdkVersion: '2.280.1',
+  constructsVersion: '10.8.1',
   //majorVersion: 1,
   defaultReleaseBranch: 'main',
   packageManager: NodePackageManager.YARN_CLASSIC,
@@ -34,11 +35,11 @@ const project = new awscdk.AwsCdkConstructLibrary({
     dotNetNamespace: 'Io.Github.StefanFreitag',
     packageId: 'Io.Github.StefanFreitag.ecrscannotifier',
   },
-  jsiiVersion: '5.x',
+  jsiiVersion: '~7.1.0',
   jestOptions: {
     jestVersion: '^29',
   },
-  typescriptVersion: '5.3.3',
+  typescriptVersion: '~6.0.0',
 });
 
 const common_exclude = ['.history/', '.venv', '.idea', '__pycache__', '.coverage'];
